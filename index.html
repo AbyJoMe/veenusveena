@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-accent="cyan">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Veenus Veena — Senior Frontend &amp; React Developer</title>
+  <meta name="description" content="Interactive frontend engineering portfolio of Veenus Veena — 8+ years building ReactJS, Vue.js, Redux, React Query, AEM Sites (ADO-E123), and enterprise CRM web platforms for Rentokil Initial, Novo Nordisk, and Humana." />
+  <meta property="og:title" content="Veenus Veena — Frontend / React Developer Portfolio" />
+  <meta property="og:description" content="Explore enterprise ReactJS, Vue.js, Redux, and AEM Sites (ADO-E123) case studies, architecture explorer, and career highlights." />
+  <meta name="theme-color" content="#080a0f" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#home" aria-label="Veenus Veena Home">
+        <span class="brand-mark">VV</span>
+        <span class="brand-text">Veenus Veena</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#work" data-nav="work">Case Studies</a>
+        <a href="#architecture" data-nav="architecture">Architecture</a>
+        <a href="#experience" data-nav="experience">Experience</a>
+        <a href="#contact" data-nav="contact">Contact</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <button class="cmd-trigger" id="open-cmd" type="button" aria-label="Open command palette">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span>Search</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch color theme" title="Toggle dark/light theme">
+          <svg class="ico-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="ico-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open menu">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <a href="#home">Home</a>
+      <a href="#work">Case Studies</a>
+      <a href="#architecture">Architecture &amp; Skills</a>
+      <a href="#experience">Career Timeline</a>
+      <a href="#contact">Contact</a>
+      <button class="btn btn-secondary" type="button" id="mobile-resume-btn">View Printable Resume</button>
+    </nav>
+  </div>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Open to Senior Frontend &amp; React roles · Kottayam, IN</span>
+          </div>
+
+          <h1 class="hero-title">
+            Veenus <span class="title-accent">Veena</span>
+          </h1>
+
+          <p class="hero-role" aria-live="polite">
+            <span class="mono-prefix">&gt;</span>
+            <span id="role-rotator">Frontend / React Developer</span>
+            <span class="caret" aria-hidden="true"></span>
+          </p>
+
+          <p class="hero-lead">
+            <strong>8+ years</strong> engineering scalable web applications and enterprise CRM platforms with
+            <strong>ReactJS, Redux, Vue.js,</strong> and <strong>Adobe Experience Manager (AEM)</strong> —
+            shipping fast, accessible interfaces for global leaders including
+            <strong>Rentokil Initial, Novo Nordisk,</strong> and <strong>Humana</strong>.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#work">
+              <span>View Case Studies</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+            </a>
+            <a class="btn btn-secondary" href="#contact">Contact Me</a>
+            <button class="btn btn-ghost" type="button" id="open-resume-btn">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
+              <span>Resume</span>
+            </button>
+          </div>
+
+          <div class="hero-meta">
+            <span class="cert-chip">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+              ADO-E123 · AEM Sites Developer Certified
+            </span>
+            <button class="meta-copy" type="button" data-copy="veenusveena1995@gmail.com">veenusveena1995@gmail.com</button>
+          </div>
+        </div>
+
+        <!-- Live Interactive Hero Component Inspector -->
+        <aside class="hero-inspector card-glow" aria-label="Interactive Component Inspector Preview">
+          <div class="inspector-chrome">
+            <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+            <div class="inspector-tabs" role="tablist" aria-label="Inspector views">
+              <button class="insp-tab active" role="tab" aria-selected="true" data-insp="react" type="button">React</button>
+              <button class="insp-tab" role="tab" aria-selected="false" data-insp="aem" type="button">AEM</button>
+              <button class="insp-tab" role="tab" aria-selected="false" data-insp="perf" type="button">Audit</button>
+            </div>
+            <span class="inspector-live">LIVE</span>
+          </div>
+          <div class="inspector-body" id="hero-inspector-body">
+            <!-- Populated dynamically by labs.js -->
+          </div>
+          <div class="inspector-footer">
+            <div class="accent-dots" role="group" aria-label="Try portfolio accent color">
+              <span class="mono-label">Theme accent</span>
+              <button type="button" class="swatch" data-set-accent="cyan" style="--sw:#22d3ee" aria-label="Cyan accent"></button>
+              <button type="button" class="swatch" data-set-accent="indigo" style="--sw:#818cf8" aria-label="Indigo accent"></button>
+              <button type="button" class="swatch" data-set-accent="emerald" style="--sw:#34d399" aria-label="Emerald accent"></button>
+              <button type="button" class="swatch" data-set-accent="rose" style="--sw:#fb7185" aria-label="Rose accent"></button>
+            </div>
+            <span class="mono-label">Press <kbd>Ctrl K</kbd></span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Impact Metrics Strip -->
+    <section class="stats-section" aria-label="Career highlights">
+      <div class="container">
+        <div class="stats-grid" id="stats-grid">
+          <!-- Rendered by app.js -->
+        </div>
+        <div class="client-marquee" aria-label="Global clients and companies">
+          <span class="mono-label">Delivered for</span>
+          <div class="client-list">
+            <span>Rentokil Initial PLC</span>
+            <i aria-hidden="true">/</i>
+            <span>Novo Nordisk</span>
+            <i aria-hidden="true">/</i>
+            <span>Humana</span>
+            <i aria-hidden="true">/</i>
+            <span>Cognizant</span>
+            <i aria-hidden="true">/</i>
+            <span>Techversant</span>
+            <i aria-hidden="true">/</i>
+            <span>Skyislimit</span>
+            <i aria-hidden="true">/</i>
+            <span>Hodo Medical</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Case Studies Section -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-head section-head-split reveal">
+          <div>
+            <span class="eyebrow">01 · Production Experience</span>
+            <h2>Selected Case Studies</h2>
+            <p class="section-lead">
+              Six production engagements spanning enterprise field-service CRM, pharmaceutical AEM sites, healthcare insurance, and customer-facing platforms.
+            </p>
+          </div>
+          <div class="filter-bar" id="work-filters" role="group" aria-label="Filter case studies">
+            <button class="chip active" data-filter="all" type="button">All (6)</button>
+            <button class="chip" data-filter="react" type="button">ReactJS</button>
+            <button class="chip" data-filter="vue" type="button">Vue.js</button>
+            <button class="chip" data-filter="aem" type="button">AEM</button>
+            <button class="chip" data-filter="crm" type="button">CRM</button>
+            <button class="chip" data-filter="integration" type="button">REST / SOAP</button>
+          </div>
+        </div>
+
+        <div class="cases-grid" id="cases-grid">
+          <!-- Rendered by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Architecture & Skills Section -->
+    <section class="section" id="architecture">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">02 · Technical Capabilities</span>
+          <h2>System Architecture &amp; Skills</h2>
+          <p class="section-lead">
+            Explore how every layer of my frontend stack fits together — from accessible UI primitives to state management, APIs, and CMS authoring.
+          </p>
+        </div>
+
+        <!-- Interactive Layer Diagram -->
+        <div class="arch-explorer card-glow reveal" id="arch-explorer">
+          <div class="arch-layers" id="arch-layers" role="tablist" aria-label="Architecture layers">
+            <!-- Rendered by app.js -->
+          </div>
+          <div class="arch-detail" id="arch-detail" role="tabpanel" aria-live="polite">
+            <!-- Rendered by app.js -->
+          </div>
+        </div>
+
+        <!-- Filterable Capability Grid -->
+        <div class="skills-grid reveal" id="skills-grid">
+          <!-- Rendered by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Career Timeline & Certification -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">03 · Career Journey</span>
+          <h2>Experience &amp; Credentials</h2>
+          <p class="section-lead">
+            Progressive frontend ownership across healthcare informatics, consumer platforms, enterprise Vue/Laravel systems, and global consulting at Cognizant.
+          </p>
+        </div>
+
+        <div class="experience-layout">
+          <ol class="timeline reveal" id="timeline">
+            <!-- Rendered by app.js -->
+          </ol>
+
+          <aside class="credentials-col reveal">
+            <div class="cert-card card-glow">
+              <div class="cert-badge-top">
+                <span class="cert-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+                </span>
+                <span class="mono-label">Verified Credential</span>
+              </div>
+              <h3>ADO-E123</h3>
+              <p class="cert-name">Adobe Experience Manager Sites Developer Certification</p>
+              <p class="cert-desc">
+                Validates hands-on expertise in AEM component architecture, editable templates, Sling models, content authoring workflows, and site performance optimization.
+              </p>
+              <div class="cert-tags">
+                <span>AEM Sites</span><span>Authoring</span><span>Templates</span>
+              </div>
+            </div>
+
+            <div class="edu-card card-glow">
+              <span class="mono-label">Education</span>
+              <h3>B.Tech in Information Technology</h3>
+              <p>Kerala University · 2013 – 2017</p>
+            </div>
+
+            <div class="principles-card card-glow">
+              <span class="mono-label">Engineering Ethos</span>
+              <ul>
+                <li><strong>Predictable state first</strong> — isolate async side effects and caching so UIs never drift out of sync.</li>
+                <li><strong>Performance as a feature</strong> — code splitting, lazy loading, and lean rendering budgets from sprint one.</li>
+                <li><strong>Author &amp; developer empathy</strong> — build reusable libraries and AEM components teams genuinely enjoy using.</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-grid reveal">
+          <div class="contact-info">
+            <span class="eyebrow">04 · Get In Touch</span>
+            <h2>Let’s build something fast &amp; memorable.</h2>
+            <p class="section-lead">
+              Looking for a Senior Frontend / React Developer, Vue.js engineer, or AEM Sites specialist? Reach out directly or send a quick message below.
+            </p>
+
+            <div class="direct-cards">
+              <button class="direct-card" type="button" data-copy="veenusveena1995@gmail.com">
+                <span class="direct-ico" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                </span>
+                <span>
+                  <small>Email · Click to copy</small>
+                  <strong>veenusveena1995@gmail.com</strong>
+                </span>
+              </button>
+
+              <button class="direct-card" type="button" data-copy="+91-7994331966">
+                <span class="direct-ico" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </span>
+                <span>
+                  <small>Phone · Click to copy</small>
+                  <strong>+91-7994331966</strong>
+                </span>
+              </button>
+
+              <div class="direct-card static">
+                <span class="direct-ico" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                </span>
+                <span>
+                  <small>Base Location</small>
+                  <strong>Kottayam, Kerala, India</strong>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form card-glow" id="contact-form" novalidate>
+            <div class="topic-row" role="group" aria-label="Inquiry topic">
+              <button type="button" class="chip active" data-topic="Frontend / React Role">Full-time Role</button>
+              <button type="button" class="chip" data-topic="AEM + React Project">AEM / React</button>
+              <button type="button" class="chip" data-topic="UI Architecture Consulting">Architecture</button>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="c-name">Your name</label>
+                <input id="c-name" type="text" autocomplete="name" placeholder="Jane Doe" required />
+                <span class="field-err" id="err-name" aria-live="polite"></span>
+              </div>
+              <div class="field">
+                <label for="c-email">Your email</label>
+                <input id="c-email" type="email" autocomplete="email" placeholder="jane@company.com" required />
+                <span class="field-err" id="err-email" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="field">
+              <div class="label-between">
+                <label for="c-message">Message</label>
+                <span class="mono-label" id="msg-count">0 / 600</span>
+              </div>
+              <textarea id="c-message" rows="4" maxlength="600" placeholder="Tell me about the team, product, or role..." required></textarea>
+              <span class="field-err" id="err-message" aria-live="polite"></span>
+            </div>
+
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">
+                <span>Compose Email</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+              </button>
+              <button class="btn btn-secondary" type="button" id="copy-draft-btn">Copy Draft</button>
+            </div>
+            <p class="form-note" id="form-status" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Veenus Veena. Engineered with semantic HTML, modern CSS &amp; vanilla ES6+.</p>
+      <div class="footer-links">
+        <button type="button" class="text-link" id="footer-resume-btn">Printable Resume</button>
+        <a href="#home">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Case Study Slide-Over Drawer -->
+  <div class="backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="case-drawer" id="case-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden>
+    <div class="drawer-head">
+      <span class="mono-label" id="drawer-eyebrow">CASE STUDY</span>
+      <button class="icon-btn" id="close-drawer" type="button" aria-label="Close case study drawer">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="drawer-body" id="drawer-body"></div>
+  </aside>
+
+  <!-- Printable Resume Modal -->
+  <div class="modal-backdrop" id="resume-modal" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title" hidden>
+    <div class="modal-card resume-modal-card">
+      <div class="modal-head no-print">
+        <div>
+          <span class="mono-label">Structured CV Preview</span>
+          <h2 id="resume-modal-title">Veenus Veena — Resume</h2>
+        </div>
+        <div class="modal-head-actions">
+          <button class="btn btn-primary btn-sm" type="button" id="print-resume-btn">Print / Save PDF</button>
+          <button class="icon-btn" type="button" id="close-resume-modal" aria-label="Close resume preview">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="resume-sheet" id="resume-sheet"></div>
+    </div>
+  </div>
+
+  <!-- Command Palette (Ctrl+K / Cmd+K) -->
+  <div class="modal-backdrop cmd-backdrop" id="cmd-modal" role="dialog" aria-modal="true" aria-label="Command palette" hidden>
+    <div class="cmd-dialog">
+      <div class="cmd-search-row">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input id="cmd-input" type="text" placeholder="Jump to section, case study, lab, theme, or action..." autocomplete="off" />
+        <kbd>ESC</kbd>
+      </div>
+      <div class="cmd-list" id="cmd-list" role="listbox"></div>
+      <div class="cmd-foot">
+        <span><kbd>&uarr;</kbd> <kbd>&darr;</kbd> Navigate</span>
+        <span><kbd>&crarr;</kbd> Run</span>
+        <span><kbd>Ctrl</kbd> <kbd>K</kbd> Toggle</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-stack" id="toast-stack" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="data.js"></script>
+  <script src="canvas.js"></script>
+  <script src="labs.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
